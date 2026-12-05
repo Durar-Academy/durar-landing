@@ -7,7 +7,7 @@ import { useState } from "react";
 export function VideoPlayer() {
   const [isPlaying, setIsPlaying] = useState(false);
 
-  const videoURL = "https://www.youtube.com/embed/X1mC1XY65Kc?si=WQ-kClI8w8lGvUrZ&amp;controls=0";
+  const videoURL = "https://www.youtube.com/embed/9mI9Y_c1tjU?si=S5QC8TZXYhq2YAzr&controls=0";
 
   const handlePlay = () => {
     setIsPlaying(true);
